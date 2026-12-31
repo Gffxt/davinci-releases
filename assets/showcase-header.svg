@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 58" width="1000" height="58" role="img" aria-label="Interface Showcase">
+  <defs>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#081222"/>
+      <stop offset="50%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#081222"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .dot1 { animation: blink 2.4s ease-in-out infinite; }
+    .dot2 { animation: blink 2.4s ease-in-out 0.4s infinite; }
+    .dot3 { animation: blink 2.4s ease-in-out 0.8s infinite; }
+    @keyframes blink {
+      0%, 100% { opacity: 0.35; }
+      50%      { opacity: 1; }
+    }
+  </style>
+  <rect x="280" y="9" width="440" height="40" rx="20" fill="url(#pillBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+  <circle cx="314" cy="29" r="3.5" fill="#38BDF8" class="dot1"/>
+  <circle cx="326" cy="29" r="3.5" fill="#818CF8" class="dot2"/>
+  <circle cx="338" cy="29" r="3.5" fill="#22C55E" class="dot3"/>
+  <text x="512" y="34" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">INTERFACE SHOWCASE</text>
+</svg>
